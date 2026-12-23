@@ -1,0 +1,44 @@
+{
+  "continuous_base_rate": 0.03,
+  "instruments": [
+    {
+      "id": "A",
+      "continuous_spread": 0.02,
+      "quantity": 2,
+      "cashflows": [
+        {
+          "years": 1,
+          "amount": 5
+        },
+        {
+          "years": 2,
+          "amount": 105
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "continuous_spread": 0.04,
+      "cashflows": [
+        {
+          "years": 3,
+          "amount": 100
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "rate_bp": 100,
+      "spread_bp": 0
+    },
+    {
+      "rate_bp": 0,
+      "spread_bp": 150
+    },
+    {
+      "rate_bp": 100,
+      "spread_bp": 150
+    }
+  ]
+}
